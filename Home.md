@@ -32,5 +32,3 @@ You can contact me using my account e-mail or opening an issue on this repo. I'l
 
 ### License and purpose of the project
 This project was created for educational purposes, to show a working Bluetooth-based Android app and the code used to achieve it. In order to pursue this goal, the project is released under the MIT license, which lets you reuse the code for any purpose you want (even commercial) with the only requirement being copying this <a href="LICENSE">project license</a> on your project.
-
-<sub>Copyright (c) 2017 Donato Rimenti</sub>
